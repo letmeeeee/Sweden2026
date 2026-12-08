@@ -1,0 +1,3 @@
+/home/wx/WorkStation/ItemCode/Italy-main/Italt2026/build/CMakeFiles/rebuild_cache.dir
+/home/wx/WorkStation/ItemCode/Italy-main/Italt2026/build/CMakeFiles/edit_cache.dir
+/home/wx/WorkStation/ItemCode/Italy-main/Italt2026/build/CMakeFiles/tems.dir
